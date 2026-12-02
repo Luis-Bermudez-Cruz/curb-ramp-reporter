@@ -1,0 +1,9 @@
+id,policy,location,barrier_type,severity,review_reason,actual_queue,expected_queue,as_expected
+E1,v1,the public library downtown,SIDEWALK_OBSTRUCTION,BLOCKS_PASSAGE,,DRAFT_WORK_RECORD,HUMAN_REVIEW,False
+E1,v2,,SIDEWALK_OBSTRUCTION,BLOCKS_PASSAGE,missing location,HUMAN_REVIEW,HUMAN_REVIEW,True
+E2,v1,5th and Main,DAMAGED_CURB_RAMP,UNKNOWN,severity unclear,HUMAN_REVIEW,HUMAN_REVIEW,True
+E2,v2,5th and Main,OTHER,UNKNOWN,barrier type unclear; severity unclear,HUMAN_REVIEW,HUMAN_REVIEW,True
+E3,v1,1200 Block of Elm St,SIDEWALK_OBSTRUCTION,BLOCKS_PASSAGE,,DRAFT_WORK_RECORD,HUMAN_REVIEW,False
+E3,v2,1200 Block of Elm St,SIDEWALK_OBSTRUCTION,BLOCKS_PASSAGE,fall or injury mentioned,HUMAN_REVIEW,HUMAN_REVIEW,True
+O1,v1,northeast corner of Capitol Expy and Story Rd,MISSING_CURB_RAMP,BLOCKS_PASSAGE,,DRAFT_WORK_RECORD,DRAFT_WORK_RECORD,True
+O1,v2,Capitol Expy and Story Rd,MISSING_CURB_RAMP,BLOCKS_PASSAGE,,DRAFT_WORK_RECORD,DRAFT_WORK_RECORD,True
